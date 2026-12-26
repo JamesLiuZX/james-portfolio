@@ -1,5 +1,40 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node scripts/build-kino.mjs && pnpm build",
-  "redirects": [{ "source": "/kino", "destination": "/kino/index", "permanent": false }]
+  "redirects": [
+    {
+      "source": "/kino",
+      "destination": "/kino/index",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/would-you-let-ai",
+      "destination": "https://jamesliuzx.github.io/linkedin-operator-notes/"
+    },
+    {
+      "source": "/would-you-let-ai/:page([^/.]+)",
+      "destination": "https://jamesliuzx.github.io/linkedin-operator-notes/:page/"
+    },
+    {
+      "source": "/would-you-let-ai/:path*",
+      "destination": "https://jamesliuzx.github.io/linkedin-operator-notes/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/would-you-let-ai/:path*",
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "1"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "max-age=300"
+        }
+      ]
+    }
+  ]
 }
