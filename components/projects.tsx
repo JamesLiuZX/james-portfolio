@@ -105,9 +105,11 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
           <Link
             href={href}
             className="absolute inset-0 z-10 rounded-2xl"
-            aria-label={`View ${project.title} case study`}
+            aria-label={project.caseStudy ? `View ${project.title} case study` : `Open ${project.title}`}
           >
-            <span className="sr-only">View {project.title} case study</span>
+            <span className="sr-only">
+              {project.caseStudy ? `View ${project.title} case study` : `Open ${project.title}`}
+            </span>
           </Link>
         ) : (
           <a

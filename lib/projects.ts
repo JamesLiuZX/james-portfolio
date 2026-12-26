@@ -30,8 +30,6 @@ export interface Project {
   draft?: boolean
 }
 
-const OPERATOR_NOTES = "https://jamesliuzx.github.io/linkedin-operator-notes"
-
 const KINO_REPO_URL = "https://github.com/JamesLiuZX/kino"
 
 const allSelectedWork: Project[] = [
@@ -54,12 +52,12 @@ const allSelectedWork: Project[] = [
     image: "/liquidity-labs.svg",
     description:
       "Two tools that turn market-quality arguments into budget lines. Market Depth Budget prices “this market feels dead” with Hanson's LMSR; Rewards Check runs Polymarket's published maker-rewards rule and shows what the pool buys per filled share.",
-    technologies: ["LMSR", "Market microstructure", "JavaScript", "SVG charts"],
+    technologies: ["LMSR", "Market microstructure", "TypeScript", "SVG charts"],
     result: "0.5% slippage bar: $34,484 subsidy per market",
     links: [
-      { label: "Market Depth Budget", href: `${OPERATOR_NOTES}/demos/liquidity-lab` },
-      { label: "Rewards Check", href: `${OPERATOR_NOTES}/demos/farm-lab` },
-      { label: "Code", href: "https://github.com/JamesLiuZX/linkedin-operator-notes" },
+      { label: "Market Depth Budget", href: "/projects/market-depth" },
+      { label: "Rewards Check", href: "/projects/rewards-check" },
+      { label: "Code", href: "https://github.com/JamesLiuZX/james-portfolio/blob/main/lib/market-tools.ts" },
     ],
   },
   {

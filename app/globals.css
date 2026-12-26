@@ -54,6 +54,15 @@
     --glow-b: 199 89% 48%;
     --ambient-a: 0.06;
     --ambient-b: 0.04;
+
+    /* Charts. A pair for two groups and a ramp for more of one thing, checked
+       for colour blindness and contrast against --surface in each theme. */
+    --viz-1: #6545e6;
+    --viz-2: #c2410c;
+    --viz-ramp-1: #a38ff5;
+    --viz-ramp-2: #6545e6;
+    --viz-ramp-3: #33208c;
+    --viz-grid: hsl(40 10% 91%);
   }
 
   .dark {
@@ -95,6 +104,13 @@
     --glow-b: 199 90% 55%;
     --ambient-a: 0.11;
     --ambient-b: 0.06;
+
+    --viz-1: #8a72f5;
+    --viz-2: #e2611f;
+    --viz-ramp-1: #5b46bd;
+    --viz-ramp-2: #8a72f5;
+    --viz-ramp-3: #c6b9ff;
+    --viz-grid: hsl(250 11% 17%);
   }
 }
 
