@@ -10,6 +10,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: `${siteUrl}/sitemap.xml`,
+    // The second one belongs to the site served at /would-you-let-ai (vercel.json).
+    sitemap: [`${siteUrl}/sitemap.xml`, `${siteUrl}/would-you-let-ai/sitemap.xml`],
   }
 }

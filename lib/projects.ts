@@ -46,6 +46,20 @@ const allSelectedWork: Project[] = [
     links: [{ label: "Live demo", href: "/demos/quorum/" }],
   },
   {
+    id: "would-you-let-ai",
+    title: "Would You Let AI ____?",
+    category: "AI agents · Publishing",
+    image: "/would-you-let-ai.webp",
+    description:
+      "One job at a time: would you hand it to AI? Each page takes a count somebody really made, lays every try out on a table and says what the count leaves out. Claude finds the count and writes the page. Plain code opens the source, checks every figure and publishes. It runs three times a week, on its own.",
+    technologies: ["Claude", "Scheduled agents", "Node.js", "GitHub Actions", "Blender"],
+    result: "Every figure checked against its source, by code",
+    links: [
+      { label: "See the tables", href: "/would-you-let-ai" },
+      { label: "Code", href: "https://github.com/JamesLiuZX/linkedin-operator-notes" },
+    ],
+  },
+  {
     id: "liquidity-reward-labs",
     title: "Market Design Toolkit",
     category: "Market design · Prediction markets",
@@ -154,4 +168,4 @@ export const primaryHref = (project: Project): string | null =>
  * self-contained demos served as plain files from /public/demos, needs a
  * normal anchor: client-side routing would look for a page that isn't there.
  */
-export const isAppRoute = (href: string) => href.startsWith("/") && !href.startsWith("/demos/")
+export const isAppRoute = (href: string) => href.startsWith("/") && !/^\/(demos|would-you-let-ai)(\/|$)/.test(href)

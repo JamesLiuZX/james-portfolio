@@ -13,7 +13,7 @@ import { earlierWork, isAppRoute, primaryHref, selectedWork, type Project } from
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Quorum, a multi-agent AI trading desk; a market-design toolkit for prediction markets; Kino, an AI image and video studio; HerbalBath; and earlier work.",
+    "Quorum, a multi-agent AI trading desk; Would You Let AI ____?, claims about AI counted out on a table; a market-design toolkit for prediction markets; Kino, an AI image and video studio; HerbalBath; and earlier work.",
 }
 
 export default function ProjectsPage() {
@@ -32,7 +32,7 @@ export default function ProjectsPage() {
               in one place.
             </>
           }
-          lede="Four projects that show how I work now: AI agents that touch markets, market design with the arithmetic shown, and AI video that runs as real ads. The earlier work below is how I got here."
+          lede="Five projects that show how I work now: AI agents that touch markets, claims about AI counted out on a table, market design with the arithmetic shown, and AI video that runs as real ads. The earlier work below is how I got here."
         />
 
         <section className="shell pb-20 md:pb-24">
